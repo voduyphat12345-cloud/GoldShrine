@@ -1,0 +1,4 @@
+name: GoldShrine
+version: 1.0.0
+main: com.mahoraga.skills.GoldShrinePlugin
+api-version: '1.21'
